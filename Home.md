@@ -1,3 +1,1 @@
-# For GitHub Editing Notes...
-
-Over yonder https://github.com/creativecommons/cc-cert-core/wiki
+Docs over yonder https://github.com/creativecommons/cc-cert-core/wiki
